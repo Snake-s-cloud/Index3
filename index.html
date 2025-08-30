@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notícia do dia</title>
+
+  <style>
+    body {
+      font-family: 'Segoe UI', Roboto, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f6f8;
+      color: #2c2c2c;
+      line-height: 1.8;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1f1f1f, #3a3a3a);
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.8rem;
+      font-weight: 600;
+    }
+
+    header p {
+      font-size: 1.15rem;
+      opacity: 0.85;
+      margin-top: 0.5rem;
+    }
+
+    main {
+      max-width: 950px;
+      margin: auto;
+      padding: 2rem;
+    }
+
+    article {
+      background: white;
+      padding: 2rem;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+      margin-bottom: 2.5rem;
+      transition: all 0.3s ease;
+    }
+
+    article:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+    }
+
+    article h2 {
+      margin-top: 0;
+      color: #c0392b;
+      font-size: 2rem;
+      border-left: 6px solid #c0392b;
+      padding-left: 14px;
+      font-weight: 600;
+    }
+
+    article h3 {
+      margin-top: 1.5rem;
+      font-size: 1.35rem;
+      color: #444;
+    }
+
+    article h4 {
+      margin-top: 1.2rem;
+      font-size: 1.15rem;
+      color: #555;
+      font-weight: 600;
+    }
+
+    article img {
+      max-width: 100%;
+      border-radius: 14px;
+      margin: 20px 0;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 22px;
+      background: linear-gradient(135deg, #c0392b, #a93226);
+      color: white;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    .btn:hover {
+      background: linear-gradient(135deg, #a93226, #922b21);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #1f1f1f;
+      color: white;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      letter-spacing: 0.5px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Notícia do dia!</h1>
+    <p>Efeitos, riscos e consequências dos esteroides anabolizantes.</p>
+  </header>
+
+  <main>
+    <!-- Parte 1 -->
+    <article>
+      <h2>Efeitos Imediatos</h2>
+      <img src="Download/anabolizantes1.jpg" alt="Imagem sobre anabolizantes">
+      <p>Os anabolizantes (ou esteroides anabolizantes androgênicos) são derivados sintéticos da testosterona. Eles podem causar efeitos rápidos no corpo logo após o início do uso, principalmente porque alteram o equilíbrio hormonal.</p>
+      
+      <button class="btn" onclick="toggleText(this)">Ler mais</button>
+      
+      <div class="extra" style="display:none;">
+        <h3>Resultados almejados (buscados pelos usuários):</h3>
+        <p>
+          Energia turbinada e força ampliada durante os exercícios;<br>
+          Em certas situações, uma onda de alegria ou leveza;<br>
+          Vigor físico prolongado, porém não por muito tempo;<br>
+          Acúmulo de água no corpo, dando um aspecto de músculos maiores.
+        </p>
+        <h3>Reações adversas imediatas (prejudiciais):</h3>
+        <p>
+          Instabilidade emocional (nervosismo, fúria, apreensão);<br>
+          Noites em claro e incapacidade de se acalmar;<br>
+          Elevação da pressão sanguínea;<br>
+          Surgimento rápido de espinhas e pele mais oleosa;<br>
+          Desconfortos na cabeça;<br>
+          Apetite desregulado (podendo variar para mais ou para menos);<br>
+          Em algumas semanas, indícios mais evidentes podem surgir, como o corpo inchado, irregularidades no ciclo menstrual feminino, perda de cabelo em indivíduos com predisposição e até mesmo problemas no funcionamento do fígado.
+        </p>
+      </div>
+    </article>
+
+    <!-- Parte 2 -->
+    <article>
+      <h2>Efeitos a Longo Prazo</h2>
+      <img src="Download/imagem.jpg" alt="Imagem sobre impacto no corpo">
+      
+      <h4>Efeitos no Sistema Cardiovascular:</h4>
+      <p>
+        Elevação da pressão arterial (hipertensão).<br>
+        Aumento do colesterol LDL (considerado ruim) e diminuição do HDL (considerado bom).<br>
+        Aumento do risco de ataques cardíacos e derrames, até mesmo em indivíduos mais jovens.<br>
+        O coração pode ficar mais espesso, com possíveis alterações no ritmo.
+      </p>
+
+      <h4>Problemas no Fígado e Rins:</h4>
+      <p>
+        Podem ocorrer danos ao fígado, incluindo o desenvolvimento de tumores, tanto benignos quanto malignos.<br>
+        A pele e os olhos podem ficar amarelados (icterícia).<br>
+        Os rins podem sofrer danos, aumentando o risco de falência renal.
+      </p>
+
+      <h4>Alterações na Pele e Aparência:</h4>
+      <p>
+        Casos graves e persistentes de acne são frequentes.<br>
+        Estrias podem surgir devido ao rápido crescimento dos músculos.<br>
+        Aceleração da calvície em homens com predisposição genética.<br>
+      </p>
+
+      <p><strong>Importante:</strong> Quanto maior o tempo de uso e a dose, maiores os perigos. Alguns efeitos, como a infertilidade ou mudanças na voz feminina, podem ser irreversíveis.</p>
+    </article>
+
+    <!-- Parte 3 -->
+    <article>
+      <h2>Aspectos Psicológicos</h2>
+      <img src="anabolizantes3.jpg" alt="Imagem sobre efeitos psicológicos">
+      
+      <button class="btn" onclick="toggleText(this)">Ler mais</button>
+      
+      <div class="extra" style="display:none;">
+        <h3>Impactos Mentais do Uso de Anabolizantes</h3>
+
+        <h4>Reações Iniciais (em um período breve):</h4>
+        <p>
+          Bem-estar e exaltação (sentimento de força e segurança).<br>
+          Aumento da propensão à violência (a conhecida "fúria do anabolizante").<br>
+          Facilidade em se aborrecer e acessos de fúria por coisas banais.<br>
+          Preocupação e apreensão.<br>
+          Dificuldade para dormir causada pelo excesso de estímulo.
+        </p>
+
+        <h4>Repercussões Duradouras:</h4>
+        <p>
+          Vício na mente (grande dificuldade em largar o uso, receio de perder massa muscular).<br>
+          Tristeza intensa (principalmente ao parar de usar).<br>
+          Instabilidade no estado de espírito (variações grandes nas emoções).<br>
+          Crises de preocupação exacerbada.<br>
+          Atitudes de desconfiança (suspeita exagerada, impressão de estar sendo seguido).<br>
+          Problemas na percepção da própria aparência (compulsão por músculos — obsessão por parecer cada vez mais forte).
+        </p>
+
+        <p><strong>Concluindo:</strong> no começo, podem dar a impressão de que trazem mais “ânimo e disposição”, porém, com o passar do tempo, os anabolizantes desequilibram a mente, elevando o perigo de problemas graves de saúde mental.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2025, Jornal Tinker.</p>
+  </footer>
+
+  <script>
+    function toggleText(botao) {
+      let extra = botao.nextElementSibling;
+      if (extra.style.display === "none") {
+        extra.style.display = "block";
+        botao.innerText = "Ler menos";
+        extra.scrollIntoView({ behavior: "smooth", block: "start" });
+      } else {
+        extra.style.display = "none";
+        botao.innerText = "Ler mais";
+      }
+    }
+  </script>
+</body>
+</html>
